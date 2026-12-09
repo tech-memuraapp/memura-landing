@@ -25,4 +25,12 @@
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
+  <url>
+    <loc>https://www.memuraapp.it/condizioni-agenti.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.memuraapp.it/condizioni-agenti.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.memuraapp.it/condizioni-agenti.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.memuraapp.it/condizioni-agenti.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
 </urlset>

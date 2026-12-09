@@ -51,8 +51,8 @@
   <!-- Copy a destra -->
   <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, system-ui, sans-serif" fill="#F4F3FF">
     <text x="560" y="265" font-size="84" font-weight="800" letter-spacing="-2">Memura</text>
-    <text x="560" y="345" font-size="38" font-weight="600" fill="#B8B3D8">Il tuo secondo cervello.</text>
-    <text x="560" y="395" font-size="30" font-weight="500" fill="#2DD4BF">Privato. Sempre con te.</text>
+    <text x="560" y="345" font-size="38" font-weight="600" fill="#B8B3D8">Note, promemoria, spese.</text>
+    <text x="560" y="395" font-size="30" font-weight="500" fill="#2DD4BF">Le tengo io.</text>
     <text x="560" y="555" font-size="22" font-weight="500" fill="#9A95B8">memuraapp.it</text>
   </g>
 </svg>

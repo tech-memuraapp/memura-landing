@@ -10,6 +10,8 @@ via custom domain. Stesso pattern di `memura-legal` (vedi
 ```
 memura-landing/
 ├── index.html        # landing IT+EN (toggle client-side)
+├── accessibilita.html     # funzioni di accessibilità supportate
+├── elimina-account.html   # come eliminare account e dati (link richiesto da Google Play)
 ├── CNAME             # www.memuraapp.it → GH Pages legge per custom domain
 ├── robots.txt
 ├── sitemap.xml
@@ -160,6 +162,9 @@ git push
   - App Store: `https://apps.apple.com/it/app/memura/id<APP_ID>`
   - Play Store: `https://play.google.com/store/apps/details?id=com.memuraapp.memura`
 - [ ] Google Play Console → **Negozio** → URL sito: `https://www.memuraapp.it/`.
+- [ ] Google Play Console → **Contenuti dell'app** → **Sicurezza dei dati** → URL per l'eliminazione dell'account:
+      `https://www.memuraapp.it/elimina-account.html`. La norma di Google chiede sia il percorso in app
+      sia questo link web; la pagina deve restare raggiungibile e citare "Memura".
 - [ ] Email contatto sviluppatore: `tech@memuraapp.it`.
 - [ ] Google Search Console: aggiungi proprietà `www.memuraapp.it` + sottometti `sitemap.xml`.
 
